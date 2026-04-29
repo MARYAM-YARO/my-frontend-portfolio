@@ -1,0 +1,100 @@
+*{
+    padding: 0;
+    margin:0;
+}
+   
+
+body{
+    background-color: rgb(200, 200, 200);
+    color:black;
+    font-family: Arial, Helvetica, sans-serif;
+    
+}
+
+ .logo{
+    text-align: center;
+    margin-top: 5px;
+    margin-bottom: 15px;
+ }
+
+.logo img{
+    width:200px;
+
+}
+
+h1{
+    text-align: center;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+h4{
+    text-align: center;
+    margin-bottom: 8px;
+}
+
+p{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin-bottom:10px;
+    text-align:center;
+}
+
+.container{
+    display: grid;
+    grid-template-columns: auto auto;
+    border: 2px solid black;
+    border-radius: 10px;
+    background-color:white;
+
+    
+}
+
+.section1{
+    border:2px solid black;
+    border-radius: 10px;
+    padding:40px;
+    margin:40px;
+    background-color:rgb(200, 200, 200);
+}
+
+.section2{
+   border:2px solid black;
+   border-radius: 10px;
+   padding:40px;
+   margin:40px;
+   background-color: rgb(200, 200, 200);
+}
+
+.section3{
+    border: 2px solid black;
+    border-radius: 10px;
+    padding:40px;
+    margin:40px;
+    background-color: rgb(200, 200, 200);
+}
+
+.images{
+    margin-bottom: 10px;
+}
+
+.big-img{
+    width:100%;
+    border-radius:10px;
+    margin-bottom: 6px;
+}
+
+.small-row{
+    display:flex;
+    gap:6px;
+}
+
+.small-row img{
+    width:50%;
+    border-radius:10px;
+}
+
+.description{
+    padding:15px;
+    background-color:white;
+    line-height: 1.6;
+    font-size:15px;
+
+}

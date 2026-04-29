@@ -1,0 +1,154 @@
+ <!DOCTYPE html>
+ <html lang="en">
+    <head>
+        <title>Form</title>
+<style>
+    *{
+        margin:0px;
+        padding:0px;
+    }
+
+
+    .formwrap{
+        background-color:rgb(149, 173, 114);
+        border-radius:2px solid black;
+        color:azure;
+        padding:10px;
+        margin:10px auto;
+        width:50%;
+        align-items: center;
+        justify-content: center;
+    }
+       
+    
+    h2{
+        background-color:rgb(40, 73, 40);
+        border-radius:2px solid white;
+        color: whitesmoke;
+        text-align: center;
+    }
+
+    .account ,input,label{
+        margin:15px auto;
+        padding:10px;
+        background-color: beige;
+        width:50%;
+        color:black;
+        border-radius:10px; 
+    }
+    
+    .address{
+        margin:15px auto;
+        padding:10px;
+        background-color: beige;
+        width:50%;
+        color:black;
+        border-radius:10px;
+        
+    }
+    .card{
+        background-color: beige;
+        width: 50%;
+        padding:10px;
+        border-radius:6px;
+        display:flex;
+        margin:15px auto;
+    }
+    .code{
+        margin: 15px auto;
+        padding:10px;
+        background-color: beige;
+        width:50%;
+        color:black;
+        border-radius:10px;
+    }
+
+    button{
+        background-color:rgb(45, 75, 45);
+        border:none;
+        border-radius:30px;
+        color:beige;
+        padding:20px;
+        margin:40px auto;
+        text-align: right;
+    }
+    .row{
+        display: flex;
+        align-items: center;
+    }
+    .row label{
+        width:50px;
+    } 
+    .row input{
+        flex:1;
+    }
+    .card-type{
+        display:flex;
+        align-items: center;
+        gap:5px;
+        font-size:10px;
+        cursor:pointer;
+    }
+    .card-type img{
+        width:22px;
+        height:auto;
+    }
+</style>
+</head>
+<body>
+    <div class="formwrap">
+        <h2>Account Details</h2>
+        <h3 style="text-align: center;">Step 1:Account Details</h3>
+        <div class="account">
+            <div class="row">
+           <label>Acct Name</label>
+           <input type="text"
+            placeholder="Account Name"><br></div>
+            <div class="row">
+           <label>Acct No</label>
+            <input type="number"
+            placeholder="Account No"><br>
+        </div>
+        </div>
+        <h3 style="text-align: center;">Step 2:Delivery Address</h3>
+        <div class="address">
+            <div class="row">
+           <label> Address</label>
+           <input type="text" style="padding:30px;"><br></div>
+           <div class="row">
+           <label>Post Code</label><input type="number"><br></div>
+           <div class="row">
+            <label>Country</label><input type="country">
+        </div>
+        </div>
+        <h3 style="text-align:center;">Step 3:Card Details</h3>
+        <div class="card">
+           <label class="card-type">
+            <input type="radio" name="card" value="visa"> 
+            <img src="./visa/Visa-Symbol.png" alt="Visa">
+            <span>Visa</span>
+            </label>
+            <label class="card-type">
+            <input type="radio" name="card" value="verve">
+            <img src="./visa/verve-logo-D5ECC702F3-seeklogo.com.png" alt="Verve">
+            <span>Verve</span>
+            </label>
+            <label class="card-type">
+            <input type="radio" name="card" value="mastercard">
+            <img src="./visa/Mastercard-Symbol.jpg" alt="Mastercard">
+            <span>Md</span>
+            </label>
+        </div>
+        <div class="code">
+            <div class="row">
+           <label>Card No</label><input type="number"><br></div>
+           <div class="row">
+            <label>Expiry Date</label><input type="date"><br></div>
+            <div class="row">
+            <label>CVV</label><input type="number">
+        </div>
+        </div>
+        <button>Submit</button>
+    </div>
+</body>
+ </html>
